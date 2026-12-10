@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>商标法对比课件</title></head>
+<body><p id="s" style="font-family:sans-serif">正在加载课件…</p>
+<script>
+(async()=>{try{let b='';for(let i=0;i<6;i++){const r=await fetch('data/chunk_'+String(i).padStart(2,'0')+'.txt');if(!r.ok)throw new Error('chunk '+i);b+=await r.text();}const bin=atob(b);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);const ds=new DecompressionStream('gzip');const st=new Blob([u]).stream().pipeThrough(ds);const html=await new Response(st).text();document.open();document.write(html);document.close();}catch(e){document.getElementById('s').textContent='加载失败：'+e.message;}})();
+</script>
+</body></html>
